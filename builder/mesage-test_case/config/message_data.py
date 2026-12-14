@@ -31,27 +31,27 @@ class Message:
         def __init__(self):
             self._instance = Message(None, None, None, None, None, None)
 
-        def message_type(self, message_type: MessageType) -> Message.MessageBuilder:
+        def with_message_type(self, message_type: MessageType) -> Message.MessageBuilder:
             self._instance.message_type = message_type
             return self
 
-        def content(self, content: str) -> Message.MessageBuilder:
+        def with_content(self, content: str) -> Message.MessageBuilder:
             self._instance.content = content
             return self
 
-        def sender(self, sender: str) -> Message.MessageBuilder:
+        def with_sender(self, sender: str) -> Message.MessageBuilder:
             self._instance.sender = sender
             return self
 
-        def recipient(self, recipient: str) -> Message.MessageBuilder:
+        def with_recipient(self, recipient: str) -> Message.MessageBuilder:
             self._instance.recipient = recipient
             return self
 
-        def is_delivered(self, is_delivered: bool) -> Message.MessageBuilder:
+        def with_is_delivered(self, is_delivered: bool) -> Message.MessageBuilder:
             self._instance.is_delivered = is_delivered
             return self
 
-        def timestamp(self, timestamp: int) -> Message.MessageBuilder:
+        def with_timestamp(self, timestamp: int) -> Message.MessageBuilder:
             self._instance.timestamp = timestamp
             return self
 
